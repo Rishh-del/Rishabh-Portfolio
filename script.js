@@ -1,25 +1,25 @@
 // ---------- project panel content: edit freely ----------
 const projects = {
   fitflex: {
-    title: "FitFlex Pro · Personalised diet system",
+    title: "FitFlex Pro · Personalized diet system",
     sub: "Major B.Tech project · team of 3 · Dec 2023 · built under faculty supervision",
     problem: "Generic diet advice ignores who you are. Working out how much someone should eat depends on their age, height, weight, lifestyle, exercise habits, goals and even motivation, and then it has to turn into food choices a person actually wants to eat.",
     process: "Combined 3 datasets (a 10,080-row user and calorie dataset, 8,690 food items with nutrition values, and a food-category dataset) and compared 5 models for predicting daily calorie needs: logistic regression, Gaussian Naive Bayes, decision tree, KNN and random forest. Random forest was the most accurate (93%). The system also calculates BMI, BMR, body fat percentage and daily energy expenditure, adjusting for motivation level and gender. A KNN recommendation engine then lets the user pick a sub-category from each of 6 food groups and a food they like, and suggests nearby items so the meal plan's calories land close to their target, with the error percentage shown. The whole thing runs as a Streamlit app.",
-    outcome: "A working end-to-end personalised diet recommender that takes 10+ user inputs and produces a daily calorie target and a meal plan across 6 food categories, with an accuracy comparison of all 5 models. We documented the limits openly (self-reported inputs, limited generalization) and wrote a roadmap: a user feedback loop, wearable data, a mobile app and expert-reviewed nutrition guidance. If I built v2 as a PM, I'd start with that feedback loop.",
+    outcome: "A working end-to-end personalized diet recommender that takes 10+ user inputs and produces a daily calorie target and a meal plan across 6 food categories, with an accuracy comparison of all 5 models. We documented the limits openly (self-reported inputs, limited generalization) and wrote a roadmap: a user feedback loop, wearable data, a mobile app and expert-reviewed nutrition guidance. If I built v2 as a PM, I'd start with that feedback loop.",
     skills: ["Machine learning", "Recommendation systems", "Personalization", "Streamlit", "Product thinking", "Teamwork"]
   },
   phishing: {
     title: "Phishing awareness simulation",
-    sub: "Computer security course project · team of 5 · I built the full system · odd semester 2023",
+    sub: "Computer security course project · I built it individually · odd semester 2023",
     problem: "Phishing works because it looks normal. People are told to 'be careful' but rarely get to see a realistic attack in a safe setting, so they don't learn what the warning signs feel like.",
-    process: "I built a cybersecurity-oriented phishing simulation using PHP, MySQLi, HTML/CSS and ML-based risk logic that mimics real credential-capture attacks. It has two parts: a Twilio-based phishing SMS module (Python) and a look-alike login website clearly labelled as a demo. I then analysed how users interacted with the message and the page to find vulnerabilities and the points where awareness needs to improve.",
-    outcome: "Reduced detection errors by 30-35% and improved unsafe-behaviour recognition by 40-50%. It's the same problem I want to work on as a product manager: helping people tell when something is a scam, at the moment it matters.",
-    skills: ["Cybersecurity awareness", "User behaviour analysis", "PHP and MySQL", "Python and Twilio", "End-to-end ownership"]
+    process: "I built a cybersecurity-oriented phishing simulation using PHP, MySQLi, HTML/CSS and ML-based risk logic that mimics real credential-capture attacks. It has two parts: a Twilio-based phishing SMS module (Python) and a look-alike login website clearly labeled as a demo. I then analyzed how users interacted with the message and the page to find vulnerabilities and the points where awareness needs to improve.",
+    outcome: "I ran it with about 250 friends and classmates. After I walked them through the red flags, a second round drew about 30–35% fewer clicks. It's the same problem I want to work on as a product manager: helping people tell when something is a scam, at the moment it matters.",
+    skills: ["Cybersecurity awareness", "User behavior analysis", "PHP and MySQL", "Python and Twilio", "End-to-end ownership"]
   },
   codegenx: {
-    title: "CodeGenX · AI legacy code modernisation",
+    title: "CodeGenX · AI legacy code modernization",
     sub: "B.Tech major project · team of 3 · Nov 2024 · built under faculty supervision",
-    problem: "Companies still run on legacy code that is expensive to maintain. Modernising it by hand is slow, repetitive and inconsistent, and teams get little visibility into what changed along the way, which makes it hard to trust the result.",
+    problem: "Companies still run on legacy code that is expensive to maintain. Modernizing it by hand is slow, repetitive and inconsistent, and teams get little visibility into what changed along the way, which makes it hard to trust the result.",
     process: "We built a multi-agent system with 7 AI agents (AutoGen, with Gemini for language understanding) covering 4 phases: code analysis, decomposition, transformation and refactoring. Dedicated validation agents check the output of each phase using cosine similarity, BLEU score, functional test pass rates and error rates. The agents talk through Django REST Framework APIs (tested with Postman), and a custom Java plugin built in Eclipse lets users run any phase on its own, choose refactoring options and see real-time feedback. We worked in Agile sprints with a retrospective after each one.",
     outcome: "A working end-to-end framework that automates analysis, decomposition, transformation and refactoring, with validation built into every step. The report does not include a measured speed-up, so I don't claim one. It does document honest limits: very large codebases slow it down, and edge cases still need a human reviewer. The product lesson I took from it: with AI output, validation and visibility are what earn trust.",
     skills: ["Multi-agent AI", "Validation design", "API design", "Agile delivery", "Product thinking", "Teamwork"]
@@ -27,9 +27,9 @@ const projects = {
   letstalk: {
     title: "Lets Talk Pro · Real-time chat app",
     sub: "B.Tech project · team of 3 · May 2024 · built under faculty supervision",
-    problem: "Messaging apps often feel fragmented: hard to personalise, awkward to connect with other services, and expected to stay fast and reliable under load. We wanted one clean app that did the basics really well.",
+    problem: "Messaging apps often feel fragmented: hard to personalize, awkward to connect with other services, and expected to stay fast and reliable under load. We wanted one clean app that did the basics really well.",
     process: "We studied leading messaging apps first, then built a full-stack app with Next.js 13, React and Tailwind CSS on the front end and MongoDB with Prisma behind it. NextAuth handles sign-in (email, Google and GitHub), Pusher powers real-time messaging, Cloudinary handles image uploads, and React Hook Form validates inputs. We ran Agile sprints, used usability testing and user interviews to decide what to build first, and set up CI/CD to ship updates quickly.",
-    outcome: "A working chat platform with one-to-one and group conversations, real-time messaging, read receipts, online and offline status, image sharing, and customisable profiles with photos and aliases. It was my first time shipping something real people could actually use, and it's where I learned to prioritise features by what users ask for.",
+    outcome: "A working chat platform with one-to-one and group conversations, real-time messaging, read receipts, online and offline status, image sharing, and customizable profiles with photos and aliases. It was my first time shipping something real people could actually use, and it's where I learned to prioritize features by what users ask for.",
     skills: ["Full-stack development", "Authentication", "Real-time systems", "User feedback", "Agile delivery", "Teamwork"]
   },
   trustnet: {
@@ -176,7 +176,7 @@ const collegePhotos = [
 
   // right: scrapbook notes, one per section (edit the text freely)
   const notes = [
-    { id: "story", top: 340, t: "stories first, products next", s: "18+ stories written so far", rot: 4, blue: 0, d: "ball" },
+    { id: "story", top: 340, t: "stories first, products next", s: "18+ film scripts written so far", rot: 4, blue: 0, d: "ball" },
     { id: "growing-up", top: 150, t: "five countries, one passport", s: "new school, new friends, again", rot: -4, blue: 1, d: "star" },
     { id: "projects", top: 560, t: "5 projects", s: "ML, AI agents, security and chat", rot: 5, blue: 0, d: "whistle" },
     { id: "work", top: 220, t: "ITGC and ITAC at EY", s: "tech risk assurance, Gurugram", rot: -3, blue: 1, d: "trophy" },
@@ -271,7 +271,7 @@ const collegePhotos = [
     { tab: ["2004–08", "Germany & Singapore"], yrs: "2004 – 2008", title: "Germany → Singapore", text: "In 2004 my family moved abroad, first to Germany and then Singapore, because my dad's work took us places.", cut: ["Germany", "Singapore"], c: [60, 30], k: 1, pins: [["ger", "Germany"], ["sin", "Singapore"]], legs: [["blr", "ger"], ["ger", "sin"]] },
     { tab: ["2008–12", "Netherlands"], yrs: "2008 – 2012", title: "Rotterdam, Netherlands", text: "International school with classmates from all over the world. Football club training, tennis lessons, and the swimming pool every weekend, where I earned three swimming diplomas (A, B and C). Best time of my childhood.", cut: ["Netherlands"], c: [55, 25], k: 1, pins: [["sin", "Singapore"], ["rot", "Rotterdam"]], legs: [["sin", "rot"]] },
     { tab: ["2012–13", "Gurugram"], yrs: "2012 – 2013", title: "Gurugram, India", text: "A year back in India: my first school here, and a lot of new friends.", cut: ["India"], c: [45, 35], k: 1, pins: [["rot", "Netherlands"], ["delhi", "Gurugram"]], legs: [["rot", "delhi"]] },
-    { tab: ["2013–15", "Malaysia"], yrs: "2013 – 2015", title: "Kuala Lumpur, Malaysia", text: "6th and 7th grade at GIIS, with school football, the cricket team, handball and throwball, and house vice-captain. Two of my favourite years.", cut: ["Malaysia"], c: [88, 15], k: 1.3, pins: [["delhi", "Gurugram"], ["kl", "Kuala Lumpur"]], legs: [["delhi", "kl"]] },
+    { tab: ["2013–15", "Malaysia"], yrs: "2013 – 2015", title: "Kuala Lumpur, Malaysia", text: "6th and 7th grade at GIIS, with school football, the cricket team, handball and throwball, and house vice-captain. Two of my favorite years.", cut: ["Malaysia"], c: [88, 15], k: 1.3, pins: [["delhi", "Gurugram"], ["kl", "Kuala Lumpur"]], legs: [["delhi", "kl"]] },
     { tab: ["2015–21", "Mumbai & Delhi"], yrs: "2015 – 2021", title: "Mumbai and Delhi", text: "10th grade in Mumbai, then 11th and 12th in Dwarka, Delhi. Captained my school football team to second place in a tournament.", cut: ["India"], c: [85, 15], k: 1.4, pins: [["kl", "Kuala Lumpur"], ["bom", "Mumbai"], ["delhi", "Dwarka, Delhi"]], legs: [["kl", "bom"], ["bom", "delhi"]] }
   ];
   const ALLLEGS = [["delhi", "blr"], ["blr", "ger"], ["ger", "sin"], ["sin", "rot"], ["rot", "delhi"], ["delhi", "kl"], ["kl", "bom"], ["bom", "delhi"]];
